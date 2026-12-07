@@ -1632,6 +1632,13 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "PeterBohan-FocusWeaver",
+    "projectName": "FocusWeaver",
+    "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",
+    "codeUrl": "https://github.com/PeterBohan/FocusWeaver",
+    "githubUsername": "PeterBohan",
+  },
+  {
     "recordId": "b1j2754-polaris",
     "projectName": "Polaris",
     "demoUrl": "https://www.youtube.com/watch?v=XMBGoc2uRH0",
